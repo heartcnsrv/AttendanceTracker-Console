@@ -1,0 +1,31 @@
+classcode,firstname,lastname,id,attendance,status
+cs211,Aguilar, Bianca,20251025,present,enrolled
+cs113,Anderson, Mark,20251000,Late,enrolled
+cs211,Bautista, Claire,20251001,Present,enrolled
+cs311,Bernardo, Christian,20251026,Absent,enrolled
+it411,Castro, Jasmine,20251027,Absent,dropped
+cs311,Cruz, Daniel,20251002,Present,enrolled
+cs113,Dela Cruz, Francis,20251028,Absent,dropped
+it411,Domingo, Alyssa,20251003,Late,enrolled
+cs113,Evangelista, John,20251004,Present,enrolled
+cs211,Estrella, Monica,20251029,Absent,dropped
+cs211,Fernandez, Maria,20251005,Late,enrolled
+cs311,Garcia, Carlo,20251006,Absent,enrolled
+it411,Hernandez, Sofia,20251007,Present,enrolled
+cs113,Ignacio, Paul,20251008,Late,enrolled
+cs211,Jimenez, Angela,20251009,Late,enrolled
+cs311,Lopez, Miguel,20251010,Absent,enrolled
+it411,Mendoza, Patricia,20251011,Late,enrolled
+cs113,Navarro, James,20251012,Late,enrolled
+cs211,Ocampo, Christine,20251013,Present,enrolled
+cs311,Pascual, Adrian,20251014,Present,enrolled
+it411,Quinto, Beatrice,20251015,Absent,enrolled
+cs113,Reyes, Joshua,20251016,Absent,enrolled
+cs211,Santos, Katrina,20251017,Late,enrolled
+cs311,Torres, Kevin,20251018,Present,enrolled
+it411,Umali, Denise,20251019,Absent,dropped
+cs113,Valdez, Robert,20251020,Late,enrolled
+cs211,Wilson, Hannah,20251021,Late,enrolled
+cs311,Xavier, Leonard,20251022,Late,enrolled
+it411,Yap, Melissa,20251023,Absent,enrolled
+cs113,Zamora, Patrick,20251024,Absent,enrolled
